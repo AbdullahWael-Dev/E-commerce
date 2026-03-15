@@ -1,9 +1,9 @@
 # 🚀 Laravel E-Commerce Platform
 
-[![Laravel](https://img.shields.io/badge/Laravel-10-orange)](https://laravel.com/) 
-[![PHP](https://img.shields.io/badge/PHP-8.2-blue)](https://www.php.net/) 
-[![MySQL](https://img.shields.io/badge/MySQL-8-yellowgreen)](https://www.mysql.com/) 
-[![Livewire](https://img.shields.io/badge/Livewire-2-purple)](https://laravel-livewire.com/) 
+[![Laravel](https://img.shields.io/badge/Laravel-orange)](https://laravel.com/) 
+[![PHP](https://img.shields.io/badge/PHP-blue)](https://www.php.net/) 
+[![MySQL](https://img.shields.io/badge/MySQL-yellowgreen)](https://www.mysql.com/) 
+[![Livewire](https://img.shields.io/badge/Livewire-purple)](https://laravel-livewire.com/) 
 [![AJAX](https://img.shields.io/badge/AJAX-vanilla-lightgrey)](https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX)
 
 A full-featured **E-Commerce system** built with **Laravel, Livewire & AJAX**.  
@@ -38,8 +38,8 @@ Designed for modern user experience, real-time interactions, and a powerful admi
 
 | Layer | Tools & Libraries |
 |-------|-----------------|
-| Backend | Laravel 10, PHP 8.2 |
-| Database | MySQL 8 |
+| Backend | Laravel , PHP |
+| Database | MySQL |
 | Frontend | HTML, CSS, JS, Blade |
 | Real-time | Livewire |
 | Interactions | AJAX |
